@@ -22,7 +22,7 @@ Stella supports the following commands:
 
 ## Contributing
 
-**Author : Hencio **
+# Author : Hencio
 
 ## Example of code : 
 
