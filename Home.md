@@ -1,71 +1,45 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Obex Data Fetching Example</title>
-  <!-- Link to Stella CSS framework -->
-  <link rel="stylesheet" href="https://unpkg.com/stella.css/dist/stella.min.css">
-  <style>
-    /* Custom CSS styles */
-    body {
-      margin: 20px;
-    }
-    pre {
-      background-color: #f4f4f4;
-      padding: 10px;
-      border-radius: 5px;
-      overflow-x: auto;
-    }
-  </style>
-</head>
-<body>
+# Stella Loader Documentation
 
-  <header class="header">
-    <h1 class="header__title">Obex Data Fetching Example</h1>
-  </header>
+Welcome to the Stella Loader Documentation! This guide provides comprehensive information and resources for utilizing Stella, the versatile loader tool for your projects.
 
-  <div class="container">
-    <section class="section">
-      <h2 class="section__title">Lua Example: Fetching Data from Obex</h2>
-      <p class="section__description">This Lua example demonstrates how to fetch data from obex and use it in your Lua script.</p>
+## Installation
 
-      <h3 class="section__subtitle">Usage:</h3>
-      <ol class="section__list">
-        <li>Define a function <code>obex_fetch()</code> to fetch data from obex.</li>
-        <li>Call <code>obex_fetch()</code> to retrieve the data.</li>
-        <li>Use the fetched data in your script.</li>
-      </ol>
+To get started with Stella, follow these steps:
 
-      <h3 class="section__subtitle">Example:</h3>
-      <pre><code class="lua">
--- Function to fetch data from obex (replace this with your actual implementation)
-local function obex_fetch()
-    -- Implement your logic here to fetch data from obex
-    -- For demonstration purposes, returning a sample table
-    return {
-        username = 'example_user',
-        build = 'nightly',
-        discord = 'example_discord#1234'
-    }
-end
+1. **Join our Discord Community**: https://discord.gg/zJQjXZGKg7
+2. **Purchase a Subscription**: Visit our sellix to purchase a subscription plan that suits your needs.
+3. **Upload Your Files**: Once subscribed, start uploading your files to our secure cloud storage.
+4. **Publish Your Files**: Easily publish your files from the Stella dashboard.
 
--- Fetch data from obex or use default values
-local obex_data = obex_fetch and obex_fetch() or {username = 'admin', build = 'nightly', discord = ''}
+## Commands
 
--- Extract username from obex data
-local username = obex_data.username
+Stella supports the following commands:
 
--- Print fetched data
-print("Fetched data:")
-print("Username:", username)
-print("Build:", obex_data.build)
-print("Discord:", obex_data.discord)
-      </code></pre>
+- `/register <username> <password>`: Register a new user.
+- `/login <username>`: Log in with your username.
+- `/redeem <code>`: Redeem a subscription code.
+- `/list_scripts`: List available scripts.
 
-      <p>Replace the <code>obex_fetch()</code> function with your actual implementation to fetch data from obex. Modify the default values or adjust the code as needed for your use case.</p>
-    </section>
-  </div>
+## Contributing
 
-</body>
-</html>
+**Author : Hencio **
+
+## Example of code : 
+
+```lua
+
+-- Define a function to fetch data from the Stella API, if available
+local stella_fetch = stella_fetch and stella_fetch() or {username = '', version = '', discord = ''}
+
+-- If stella_fetch is not available, set it to an empty table with default values
+-- This ensures that even if the API call fails or isn't implemented, the program won't break
+-- The default values include an empty string for username, version, and discord
+-- This allows the program to gracefully handle missing or incomplete data
+
+-- Now, let's define the structure of the data fetched from Stella API
+local stella_fetch = {
+    username = '',   -- Placeholder for the username obtained from Stella API
+    version = '',    -- Placeholder for the version information obtained from Stella API
+    discord = ''     -- Placeholder for the Discord handle obtained from Stella API
+}
+```
